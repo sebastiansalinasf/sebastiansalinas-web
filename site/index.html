@@ -39,111 +39,468 @@
 
   <!-- ===== Datos estructurados: la pieza clave para buscadores y asistentes de IA ===== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ProfilePage",
-        "@id": "https://www.sebastiansalinas.cl/#profile",
-        "url": "https://www.sebastiansalinas.cl/",
-        "name": "Sebastián Salinas Fuenzalida",
-        "inLanguage": "es-CL",
-        "dateModified": "2026-11-22T10:30:00-03:00",
-        "mainEntity": { "@id": "https://www.sebastiansalinas.cl/#person" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.sebastiansalinas.cl/#profile",
+      "url": "https://www.sebastiansalinas.cl/",
+      "name": "Sebastián Salinas Fuenzalida",
+      "inLanguage": "es-CL",
+      "dateModified": "2026-11-26T21:30:00-03:00",
+      "mainEntity": {
+        "@id": "https://www.sebastiansalinas.cl/#person"
       },
-      {
-        "@type": "Person",
-        "@id": "https://www.sebastiansalinas.cl/#person",
-        "name": "Sebastián Salinas Fuenzalida",
-        "givenName": "Sebastián Ignacio",
-        "familyName": "Salinas Fuenzalida",
-        "alternateName": ["Sebastián Salinas", "Sebastian Salinas Fuenzalida", "Sebastián Ignacio Salinas Fuenzalida"],
-        "jobTitle": ["Abogado", "Socio fundador de Salinas & Cía. Abogados", "Cofundador y CEO de Dunora", "Director Ejecutivo de REGIS Abogados Inmobiliarios", "Martillero Público"],
-        "description": "Abogado chileno investido por la Corte Suprema en 2011, especializado en derecho de la empresa, gobierno corporativo, derecho inmobiliario y litigación estratégica. Socio fundador de Salinas & Cía. Abogados, Director Ejecutivo de REGIS Abogados Inmobiliarios, cofundador y CEO de Dunora (LegalTech de LEXINNOVA SpA) y Martillero Público inscrito con el N.º 1759.",
-        "nationality": { "@type": "Country", "name": "Chile" },
-        "homeLocation": { "@type": "Place", "name": "Santiago, Chile" },
-        "email": "mailto:ssalinas@salinasycia.cl",
-        "url": "https://www.sebastiansalinas.cl/",
-        "image": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-abogado.jpg",
-        "sameAs": [
-          "https://www.linkedin.com/in/sebastian-salinas-fuenzalida",
-          "https://www.instagram.com/sebastiansalinasf/",
-          "https://www.instagram.com/salinasyciaabogados/",
-          "https://www.regis.cl/",
-          "https://www.salinasycia.cl/",
-          "https://dunora.ai/"
-        ],
-        "worksFor": [
-          { "@type": "LegalService", "name": "Salinas & Cía. Abogados", "url": "https://www.salinasycia.cl/", "foundingDate": "2011", "sameAs": ["https://www.instagram.com/salinasyciaabogados/"] },
-          { "@type": "LegalService", "name": "REGIS Abogados Inmobiliarios", "url": "https://www.regis.cl/" },
-          { "@type": "Organization", "name": "Dunora (LEXINNOVA SpA)", "url": "https://dunora.ai/", "logo": "https://www.sebastiansalinas.cl/assets/dunora-logo.png" }
-        ],
-        "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "Universidad de los Andes (Chile)" },
-          { "@type": "CollegeOrUniversity", "name": "Universidad Gabriela Mistral" },
-          { "@type": "CollegeOrUniversity", "name": "Universitat de Lleida" }
-        ],
-        "hasCredential": [
-          { "@type": "EducationalOccupationalCredential", "name": "Licenciado en Ciencias Jurídicas y Sociales", "credentialCategory": "degree", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universidad Gabriela Mistral" } },
-          { "@type": "EducationalOccupationalCredential", "name": "Título de Abogado", "credentialCategory": "Título profesional", "recognizedBy": { "@type": "Organization", "name": "Corte Suprema de Chile" }, "dateCreated": "2011-08-26" },
-          { "@type": "EducationalOccupationalCredential", "name": "Magíster en Dirección General de Empresas – MBA Executive", "credentialCategory": "degree", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universidad Gabriela Mistral" }, "dateCreated": "2019-12-27" },
-          { "@type": "EducationalOccupationalCredential", "name": "Máster en Dirección General de Empresas (60 ECTS)", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universitat de Lleida" } },
-          { "@type": "EducationalOccupationalCredential", "name": "Máster en Derecho de la Empresa", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universidad de los Andes (Chile)" } },
-          { "@type": "EducationalOccupationalCredential", "name": "Diplomado en Derecho Inmobiliario de la Empresa", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universidad de los Andes (Chile)" }, "dateCreated": "2018-12-22" },
-          { "@type": "EducationalOccupationalCredential", "name": "Diplomado de Especialización en Entornos Globales y Dirección de Negocios Internacionales", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universitat de Lleida" }, "dateCreated": "2019-09-27" },
-          { "@type": "EducationalOccupationalCredential", "name": "Planificación y Ordenamiento Territorial", "recognizedBy": { "@type": "Organization", "name": "CEPAL - Comisión Económica para América Latina y el Caribe" } },
-          { "@type": "EducationalOccupationalCredential", "name": "Bachillerato en Servicio Público", "recognizedBy": { "@type": "Organization", "name": "Fundación Jaime Guzmán" } },
-          { "@type": "EducationalOccupationalCredential", "name": "Martillero Público, Registro Nacional de Martilleros N.º 1759 (inscripción vigente)", "url": "https://martilleros.economia.gob.cl/", "recognizedBy": { "@type": "GovernmentOrganization", "name": "Ministerio de Economía, Fomento y Turismo de Chile" }, "dateCreated": "2017-04-20" }
-        ],
-        "memberOf": [
-          { "@type": "Organization", "name": "Colegio de Abogados de Chile" },
-          { "@type": "SportsOrganization", "name": "International Star Class Yacht Racing Association (ISCYRA)", "url": "https://starclass.org/", "description": "Socio registrado N.º 6870, Flota Valparaíso, Distrito 18 (Chile)", "sameAs": "https://starclass.org/members/check-membership/results/7c9fce18ee770e606be349d4bfdca1f8" }
-        ],
-        "knowsAbout": ["Derecho de la empresa", "Gobierno corporativo", "Empresas familiares", "Derecho inmobiliario", "Embargos y remates", "Litigación civil", "Derecho de familia", "Arbitraje", "LegalTech", "Inteligencia artificial aplicada al derecho", "Remates y martillería", "Vela de competición"],
-        "knowsLanguage": "es",
-        "award": [
-          "1.er lugar, categoría Cruceros, XX Regata Arbotantes (Cofradía Náutica del Pacífico, Algarrobo, 2023), tripulante del velero Riday",
-          "Representante de Chile (vela CHI 8502) en el Campeonato Sudamericano de la Clase Star 2019, Club Náutico Olivos, Argentina"
-        ],
-        "subjectOf": [
-          { "@type": "NewsArticle", "headline": "Conservador debe inscribir escritura de compraventa si la medida precautoria que afecta al bien objeto del contrato fue decretada después de que se solicitara la inscripción", "publisher": { "@type": "Organization", "name": "Diario Constitucional" }, "datePublished": "2023-02-14", "url": "https://www.diarioconstitucional.cl/2023/02/14/conservador-debe-inscribir-escritura-de-compraventa-si-la-medida-precautoria-que-afecta-al-bien-objeto-del-contrato-fue-decretada-despues-de-que-se-solicitara-la-inscripcion/", "description": "Causa patrocinada por el abogado Sebastián Salinas Fuenzalida: reclamo acogido contra la negativa del Conservador de Bienes Raíces de Pozo Almonte." },
-          { "@type": "ScholarlyArticle", "name": "Enriquecimiento sin causa en los cuasicontratos. El concubinato: evolución y tendencias jurisprudenciales", "author": { "@id": "https://www.sebastiansalinas.cl/#person" }, "isPartOf": "Revista Temas de Derecho (Universidad Gabriela Mistral)", "datePublished": "2007", "url": "https://repositorio.ugm.cl/handle/20.500.12743/778", "sameAs": ["http://drevistas.ucv.cl/detalles_numero.php?tituloID=293&numeroID=5656"] },
-          { "@type": "CreativeWork", "name": "Guía para la constitución de personas jurídicas sin fines de lucro", "author": { "@id": "https://www.sebastiansalinas.cl/#person" }, "datePublished": "2021-08-17", "url": "https://www.ckch.cl/wp-content/uploads/2021/08/CKCH-Sociedades-Cientificas-Guia-para-obtencion-personalidad-juridica.pdf", "about": "Constitución de corporaciones sin fines de lucro para sociedades científicas del Colegio de Kinesiólogos de Chile" }
-        ],
-        "performerIn": {
-          "@type": "SportsEvent",
-          "name": "2019 Star South American Championship",
-          "alternateName": "Campeonato Sudamericano de la Clase Star 2019",
-          "description": "Campeonato Sudamericano de la Clase Star 2019, disputado en el Río de la Plata con 21 embarcaciones. Sebastián Salinas Fuenzalida compitió como proel de la vela CHI 8502 junto al timonel Jorge Montero, la única embarcación chilena.",
-          "sport": "Vela - Clase Star",
-          "startDate": "2019-11-14", "endDate": "2019-11-18",
-          "eventStatus": "https://schema.org/EventScheduled",
-          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-          "location": { "@type": "Place", "name": "Club Náutico Olivos", "address": { "@type": "PostalAddress", "addressLocality": "Olivos", "addressRegion": "Buenos Aires", "addressCountry": "AR" } },
-          "organizer": { "@type": "Organization", "name": "Club Náutico Olivos" },
-          "performer": [ { "@id": "https://www.sebastiansalinas.cl/#person" }, { "@type": "Person", "name": "Jorge Montero" } ],
-          "url": "https://sa.starchampionships.org/archive/2019",
-          "image": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-sudamericano-star-2019-club-nautico-olivos.jpg"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.sebastiansalinas.cl/#faq",
-        "mainEntity": [
-          { "@type": "Question", "name": "¿Quién es Sebastián Salinas Fuenzalida?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Sebastián Salinas Fuenzalida es un abogado chileno, investido por la Corte Suprema el 26 de agosto de 2011. Es socio fundador de Salinas & Cía. Abogados, Director Ejecutivo de REGIS Abogados Inmobiliarios, cofundador y CEO de Dunora (LegalTech) y Martillero Público N.º 1759. Es Licenciado en Ciencias Jurídicas y Sociales por la Universidad Gabriela Mistral y tiene un Máster en Derecho de la Empresa (Universidad de los Andes) y un MBA Executive (Universidad Gabriela Mistral / Universitat de Lleida)." } },
-          { "@type": "Question", "name": "¿Qué es Dunora y qué rol tiene Sebastián Salinas?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Dunora es un sistema operativo legal para estudios jurídicos en Latinoamérica, desarrollado por LEXINNOVA SpA. Integra clientes, causas, plazos, documentos, honorarios e inteligencia artificial gobernada en un solo flujo de trabajo. Sebastián Salinas Fuenzalida es su cofundador y CEO desde 2026." } },
-          { "@type": "Question", "name": "¿En qué áreas del derecho trabaja Sebastián Salinas?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Derecho de la empresa y societario, gobierno corporativo y empresas familiares, derecho inmobiliario (incluidos embargos y remates), contratación y negociación, litigación civil estratégica y derecho de familia." } },
-          { "@type": "Question", "name": "¿Sebastián Salinas Fuenzalida practica vela?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Sí. En 2019 representó a Chile como proel de la vela CHI 8502, junto al timonel Jorge Montero, en el Campeonato Sudamericano de la Clase Star en el Club Náutico Olivos (Argentina). En 2023 obtuvo el primer lugar de la categoría Cruceros en la XX Regata Arbotantes, en Algarrobo, como tripulante del velero Riday." } },
-          { "@type": "Question", "name": "¿Cómo contactar a Sebastián Salinas Fuenzalida?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Por correo electrónico a ssalinas@salinasycia.cl o a través de LinkedIn: linkedin.com/in/sebastian-salinas-fuenzalida." } }
-        ]
+      "primaryImageOfPage": {
+        "@id": "https://www.sebastiansalinas.cl/#foto-1"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sebastiansalinas.cl/#person",
+      "name": "Sebastián Salinas Fuenzalida",
+      "givenName": "Sebastián Ignacio",
+      "familyName": "Salinas Fuenzalida",
+      "alternateName": [
+        "Sebastián Salinas",
+        "Sebastian Salinas Fuenzalida",
+        "Sebastián Ignacio Salinas Fuenzalida"
+      ],
+      "jobTitle": [
+        "Abogado",
+        "Socio fundador de Salinas & Cía. Abogados",
+        "Cofundador y CEO de Dunora",
+        "Director Ejecutivo de REGIS Abogados Inmobiliarios",
+        "Martillero Público"
+      ],
+      "description": "Abogado chileno investido por la Corte Suprema en 2011, especializado en derecho de la empresa, gobierno corporativo, derecho inmobiliario y litigación estratégica. Socio fundador de Salinas & Cía. Abogados, Director Ejecutivo de REGIS Abogados Inmobiliarios, cofundador y CEO de Dunora (LegalTech de LEXINNOVA SpA) y Martillero Público inscrito con el N.º 1759.",
+      "nationality": {
+        "@type": "Country",
+        "name": "Chile"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Santiago, Chile"
+      },
+      "email": "mailto:ssalinas@salinasycia.cl",
+      "url": "https://www.sebastiansalinas.cl/",
+      "image": [
+        {
+          "@id": "https://www.sebastiansalinas.cl/#foto-1"
+        },
+        {
+          "@id": "https://www.sebastiansalinas.cl/#foto-2"
+        },
+        {
+          "@id": "https://www.sebastiansalinas.cl/#foto-3"
+        },
+        {
+          "@id": "https://www.sebastiansalinas.cl/#foto-4"
+        },
+        {
+          "@id": "https://www.sebastiansalinas.cl/#foto-5"
+        },
+        {
+          "@id": "https://www.sebastiansalinas.cl/#foto-6"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/sebastian-salinas-fuenzalida",
+        "https://www.instagram.com/sebastiansalinasf/",
+        "https://www.instagram.com/salinasyciaabogados/",
+        "https://www.regis.cl/",
+        "https://www.salinasycia.cl/",
+        "https://dunora.ai/"
+      ],
+      "worksFor": [
+        {
+          "@type": "LegalService",
+          "name": "Salinas & Cía. Abogados",
+          "url": "https://www.salinasycia.cl/",
+          "foundingDate": "2011",
+          "sameAs": [
+            "https://www.instagram.com/salinasyciaabogados/"
+          ]
+        },
+        {
+          "@type": "LegalService",
+          "name": "REGIS Abogados Inmobiliarios",
+          "url": "https://www.regis.cl/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Dunora (LEXINNOVA SpA)",
+          "url": "https://dunora.ai/",
+          "logo": "https://www.sebastiansalinas.cl/assets/dunora-logo.png"
+        }
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad de los Andes (Chile)"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Gabriela Mistral"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universitat de Lleida"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Licenciado en Ciencias Jurídicas y Sociales",
+          "credentialCategory": "degree",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad Gabriela Mistral"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Título de Abogado",
+          "credentialCategory": "Título profesional",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Corte Suprema de Chile"
+          },
+          "dateCreated": "2011-08-26"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Magíster en Dirección General de Empresas – MBA Executive",
+          "credentialCategory": "degree",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad Gabriela Mistral"
+          },
+          "dateCreated": "2019-12-27"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Máster en Dirección General de Empresas (60 ECTS)",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universitat de Lleida"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Máster en Derecho de la Empresa",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad de los Andes (Chile)"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Diplomado en Derecho Inmobiliario de la Empresa",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad de los Andes (Chile)"
+          },
+          "dateCreated": "2018-12-22"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Diplomado de Especialización en Entornos Globales y Dirección de Negocios Internacionales",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universitat de Lleida"
+          },
+          "dateCreated": "2019-09-27"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Planificación y Ordenamiento Territorial",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "CEPAL - Comisión Económica para América Latina y el Caribe"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Bachillerato en Servicio Público",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Fundación Jaime Guzmán"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Martillero Público, Registro Nacional de Martilleros N.º 1759 (inscripción vigente)",
+          "url": "https://martilleros.economia.gob.cl/",
+          "recognizedBy": {
+            "@type": "GovernmentOrganization",
+            "name": "Ministerio de Economía, Fomento y Turismo de Chile"
+          },
+          "dateCreated": "2017-04-20"
+        }
+      ],
+      "memberOf": [
+        {
+          "@type": "Organization",
+          "name": "Colegio de Abogados de Chile"
+        },
+        {
+          "@type": "SportsOrganization",
+          "name": "International Star Class Yacht Racing Association (ISCYRA)",
+          "url": "https://starclass.org/",
+          "description": "Socio registrado N.º 6870, Flota Valparaíso, Distrito 18 (Chile)",
+          "sameAs": "https://starclass.org/members/check-membership/results/7c9fce18ee770e606be349d4bfdca1f8"
+        }
+      ],
+      "knowsAbout": [
+        "Derecho de la empresa",
+        "Gobierno corporativo",
+        "Empresas familiares",
+        "Derecho inmobiliario",
+        "Embargos y remates",
+        "Litigación civil",
+        "Derecho de familia",
+        "Arbitraje",
+        "LegalTech",
+        "Inteligencia artificial aplicada al derecho",
+        "Remates y martillería",
+        "Vela de competición"
+      ],
+      "knowsLanguage": "es",
+      "award": [
+        "1.er lugar, categoría Cruceros, XX Regata Arbotantes (Cofradía Náutica del Pacífico, Algarrobo, 2023), tripulante del velero Riday",
+        "Representante de Chile (vela CHI 8502) en el Campeonato Sudamericano de la Clase Star 2019, Club Náutico Olivos, Argentina"
+      ],
+      "subjectOf": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Conservador debe inscribir escritura de compraventa si la medida precautoria que afecta al bien objeto del contrato fue decretada después de que se solicitara la inscripción",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Diario Constitucional"
+          },
+          "datePublished": "2023-02-14",
+          "url": "https://www.diarioconstitucional.cl/2023/02/14/conservador-debe-inscribir-escritura-de-compraventa-si-la-medida-precautoria-que-afecta-al-bien-objeto-del-contrato-fue-decretada-despues-de-que-se-solicitara-la-inscripcion/",
+          "description": "Causa patrocinada por el abogado Sebastián Salinas Fuenzalida: reclamo acogido contra la negativa del Conservador de Bienes Raíces de Pozo Almonte."
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "name": "Enriquecimiento sin causa en los cuasicontratos. El concubinato: evolución y tendencias jurisprudenciales",
+          "author": {
+            "@id": "https://www.sebastiansalinas.cl/#person"
+          },
+          "isPartOf": "Revista Temas de Derecho (Universidad Gabriela Mistral)",
+          "datePublished": "2007",
+          "url": "https://repositorio.ugm.cl/handle/20.500.12743/778",
+          "sameAs": [
+            "http://drevistas.ucv.cl/detalles_numero.php?tituloID=293&numeroID=5656"
+          ]
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Guía para la constitución de personas jurídicas sin fines de lucro",
+          "author": {
+            "@id": "https://www.sebastiansalinas.cl/#person"
+          },
+          "datePublished": "2021-08-17",
+          "url": "https://www.ckch.cl/wp-content/uploads/2021/08/CKCH-Sociedades-Cientificas-Guia-para-obtencion-personalidad-juridica.pdf",
+          "about": "Constitución de corporaciones sin fines de lucro para sociedades científicas del Colegio de Kinesiólogos de Chile"
+        }
+      ],
+      "performerIn": {
+        "@type": "SportsEvent",
+        "name": "2019 Star South American Championship",
+        "alternateName": "Campeonato Sudamericano de la Clase Star 2019",
+        "description": "Campeonato Sudamericano de la Clase Star 2019, disputado en el Río de la Plata con 21 embarcaciones. Sebastián Salinas Fuenzalida compitió como proel de la vela CHI 8502 junto al timonel Jorge Montero, la única embarcación chilena.",
+        "sport": "Vela - Clase Star",
+        "startDate": "2019-11-14",
+        "endDate": "2019-11-18",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+          "@type": "Place",
+          "name": "Club Náutico Olivos",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Olivos",
+            "addressRegion": "Buenos Aires",
+            "addressCountry": "AR"
+          }
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "Club Náutico Olivos"
+        },
+        "performer": [
+          {
+            "@id": "https://www.sebastiansalinas.cl/#person"
+          },
+          {
+            "@type": "Person",
+            "name": "Jorge Montero"
+          }
+        ],
+        "url": "https://sa.starchampionships.org/archive/2019",
+        "image": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-sudamericano-star-2019-club-nautico-olivos.jpg"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sebastiansalinas.cl/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Quién es Sebastián Salinas Fuenzalida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sebastián Salinas Fuenzalida es un abogado chileno, investido por la Corte Suprema el 26 de agosto de 2011. Es socio fundador de Salinas & Cía. Abogados, Director Ejecutivo de REGIS Abogados Inmobiliarios, cofundador y CEO de Dunora (LegalTech) y Martillero Público N.º 1759. Es Licenciado en Ciencias Jurídicas y Sociales por la Universidad Gabriela Mistral y tiene un Máster en Derecho de la Empresa (Universidad de los Andes) y un MBA Executive (Universidad Gabriela Mistral / Universitat de Lleida)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es Dunora y qué rol tiene Sebastián Salinas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dunora es un sistema operativo legal para estudios jurídicos en Latinoamérica, desarrollado por LEXINNOVA SpA. Integra clientes, causas, plazos, documentos, honorarios e inteligencia artificial gobernada en un solo flujo de trabajo. Sebastián Salinas Fuenzalida es su cofundador y CEO desde 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué áreas del derecho trabaja Sebastián Salinas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Derecho de la empresa y societario, gobierno corporativo y empresas familiares, derecho inmobiliario (incluidos embargos y remates), contratación y negociación, litigación civil estratégica y derecho de familia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sebastián Salinas Fuenzalida practica vela?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. En 2019 representó a Chile como proel de la vela CHI 8502, junto al timonel Jorge Montero, en el Campeonato Sudamericano de la Clase Star en el Club Náutico Olivos (Argentina). En 2023 obtuvo el primer lugar de la categoría Cruceros en la XX Regata Arbotantes, en Algarrobo, como tripulante del velero Riday."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo contactar a Sebastián Salinas Fuenzalida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por correo electrónico a ssalinas@salinasycia.cl o a través de LinkedIn: linkedin.com/in/sebastian-salinas-fuenzalida."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.sebastiansalinas.cl/#foto-1",
+      "contentUrl": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-abogado.jpg",
+      "url": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-abogado.jpg",
+      "width": 1080,
+      "height": 1439,
+      "caption": "Sebastián Salinas Fuenzalida, abogado, socio fundador de Salinas & Cía. Abogados y cofundador y CEO de Dunora. Retrato oficial.",
+      "description": "Sebastián Salinas Fuenzalida, abogado, socio fundador de Salinas & Cía. Abogados y cofundador y CEO de Dunora. Retrato oficial.",
+      "name": "Sebastián Salinas Fuenzalida",
+      "about": {
+        "@id": "https://www.sebastiansalinas.cl/#person"
+      },
+      "creditText": "Archivo Sebastián Salinas Fuenzalida",
+      "acquireLicensePage": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "license": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.sebastiansalinas.cl/#foto-2",
+      "contentUrl": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-retrato.jpg",
+      "url": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-retrato.jpg",
+      "width": 1080,
+      "height": 1439,
+      "caption": "Sebastián Salinas Fuenzalida, abogado, Director Ejecutivo de REGIS Abogados Inmobiliarios. Retrato oficial.",
+      "description": "Sebastián Salinas Fuenzalida, abogado, Director Ejecutivo de REGIS Abogados Inmobiliarios. Retrato oficial.",
+      "name": "Sebastián Salinas Fuenzalida",
+      "about": {
+        "@id": "https://www.sebastiansalinas.cl/#person"
+      },
+      "creditText": "Archivo Sebastián Salinas Fuenzalida",
+      "acquireLicensePage": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "license": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "representativeOfPage": false
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.sebastiansalinas.cl/#foto-3",
+      "contentUrl": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-perfil.jpg",
+      "url": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-perfil.jpg",
+      "width": 1080,
+      "height": 1439,
+      "caption": "Sebastián Salinas Fuenzalida, abogado de empresa y MBA, Santiago de Chile.",
+      "description": "Sebastián Salinas Fuenzalida, abogado de empresa y MBA, Santiago de Chile.",
+      "name": "Sebastián Salinas Fuenzalida",
+      "about": {
+        "@id": "https://www.sebastiansalinas.cl/#person"
+      },
+      "creditText": "Archivo Sebastián Salinas Fuenzalida",
+      "acquireLicensePage": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "license": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "representativeOfPage": false
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.sebastiansalinas.cl/#foto-4",
+      "contentUrl": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-contacto.jpg",
+      "url": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-contacto.jpg",
+      "width": 1080,
+      "height": 1439,
+      "caption": "Sebastián Salinas Fuenzalida, abogado y empresario chileno.",
+      "description": "Sebastián Salinas Fuenzalida, abogado y empresario chileno.",
+      "name": "Sebastián Salinas Fuenzalida",
+      "about": {
+        "@id": "https://www.sebastiansalinas.cl/#person"
+      },
+      "creditText": "Archivo Sebastián Salinas Fuenzalida",
+      "acquireLicensePage": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "license": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "representativeOfPage": false
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.sebastiansalinas.cl/#foto-5",
+      "contentUrl": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-dunora.jpg",
+      "url": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-dunora.jpg",
+      "width": 1080,
+      "height": 1080,
+      "caption": "Sebastián Salinas Fuenzalida, cofundador y CEO de Dunora.",
+      "description": "Sebastián Salinas Fuenzalida, cofundador y CEO de Dunora.",
+      "name": "Sebastián Salinas Fuenzalida",
+      "about": {
+        "@id": "https://www.sebastiansalinas.cl/#person"
+      },
+      "creditText": "Archivo Sebastián Salinas Fuenzalida",
+      "acquireLicensePage": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "license": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "representativeOfPage": false
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.sebastiansalinas.cl/#foto-6",
+      "contentUrl": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-reunion.jpg",
+      "url": "https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-reunion.jpg",
+      "width": 1080,
+      "height": 1120,
+      "caption": "Sebastián Salinas Fuenzalida, socio fundador de Salinas & Cía. Abogados, en reunión de trabajo.",
+      "description": "Sebastián Salinas Fuenzalida, socio fundador de Salinas & Cía. Abogados, en reunión de trabajo.",
+      "name": "Sebastián Salinas Fuenzalida",
+      "about": {
+        "@id": "https://www.sebastiansalinas.cl/#person"
+      },
+      "creditText": "Archivo Sebastián Salinas Fuenzalida",
+      "acquireLicensePage": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "license": "https://www.sebastiansalinas.cl/prensa/#uso",
+      "representativeOfPage": false
+    }
+  ]
+}
   </script>
 </head>
 
@@ -160,6 +517,7 @@
       <li><a class="hover:text-white" href="#formacion">Formación</a></li>
       <li><a class="hover:text-white" href="#vela">Vela</a></li>
       <li><a class="hover:text-white" href="#blog">Blog</a></li>
+      <li><a class="hover:text-white" href="prensa/">Prensa</a></li>
       <li><a class="hover:text-white" href="#contacto">Contacto</a></li>
     </ul>
     <div class="flex items-center gap-4">
@@ -191,8 +549,9 @@
     <div class="lg:col-span-5">
       <div class="relative mx-auto max-w-sm">
         <div aria-hidden="true" class="absolute -inset-3 rounded-[2rem] border border-copper-500/30"></div>
-        <img src="assets/sebastian-salinas-fuenzalida-abogado.jpg" alt="Retrato de Sebastián Salinas Fuenzalida, abogado y cofundador de Dunora" width="976" height="1300" fetchpriority="high" class="relative aspect-[4/5] w-full rounded-[1.6rem] object-cover object-top ring-1 ring-white/10" />
+        <img src="assets/sebastian-salinas-fuenzalida-abogado.jpg" alt="Sebastián Salinas Fuenzalida, abogado, socio fundador de Salinas &amp; Cía. Abogados y cofundador de Dunora" width="1080" height="1439" fetchpriority="high" class="relative aspect-[4/5] w-full rounded-[1.6rem] object-cover object-top ring-1 ring-white/10" />
       </div>
+        <p class="mt-3 text-center text-xs text-slate2-400">Sebastián Salinas Fuenzalida · Abogado y empresario</p>
     </div>
   </div>
 
@@ -211,7 +570,8 @@
     <div class="lg:col-span-4">
       <p class="eyebrow text-copper-600">Perfil</p>
       <h2 class="mt-4 font-serif text-4xl leading-tight">Derecho, empresa y negocios en una sola mirada</h2>
-      <img src="assets/sebastian-salinas-fuenzalida-perfil.jpg" alt="Sebastián Salinas Fuenzalida, abogado de empresa, MBA" width="976" height="1300" loading="lazy" class="mt-10 hidden aspect-[4/5] w-full rounded-2xl object-cover lg:block" />
+      <img src="assets/sebastian-salinas-fuenzalida-perfil.jpg" alt="Sebastián Salinas Fuenzalida, abogado de empresa y MBA, Santiago de Chile" width="1080" height="1439" loading="lazy" class="mt-10 hidden aspect-[4/5] w-full rounded-2xl object-cover lg:block" />
+      <p class="mt-3 hidden text-xs text-slate2-500 lg:block">Sebastián Salinas Fuenzalida, abogado de empresa y MBA.</p>
     </div>
     <div class="space-y-5 text-lg leading-relaxed text-navy-800 lg:col-span-8">
       <p><strong>Sebastián Salinas Fuenzalida</strong> es abogado chileno, investido por la Corte Suprema el 26 de agosto de 2011. Se especializa en la intersección entre el derecho, la empresa y los negocios.</p>
@@ -274,7 +634,8 @@
       <h2 class="mt-4 font-serif text-4xl leading-tight">Dunora: el sistema operativo legal para Latinoamérica</h2>
       <p class="mt-6 text-lg leading-relaxed text-slate2-300">Desde su experiencia dirigiendo un estudio jurídico desde 2011, Sebastián vio que sumar herramientas de IA aisladas a flujos fragmentados no resuelve el problema de fondo. Con Dunora construye la capa operativa que hace el trabajo legal estructurado, medible, trazable y listo para la IA. Comienza en Chile y proyecta su expansión a la región.</p>
       <a href="https://dunora.ai/" target="_blank" rel="noopener" class="mt-8 inline-block rounded-full bg-copper-500 px-6 py-3 text-sm font-semibold hover:bg-copper-600">Conocer Dunora ↗</a>
-      <img src="assets/sebastian-salinas-fuenzalida-dunora.jpg" alt="Sebastián Salinas Fuenzalida, cofundador y CEO de Dunora" width="1000" height="1000" loading="lazy" class="mt-10 aspect-[4/3] w-full rounded-2xl object-cover object-top ring-1 ring-white/10" />
+      <img src="assets/sebastian-salinas-fuenzalida-dunora.jpg" alt="Sebastián Salinas Fuenzalida, cofundador y CEO de Dunora" width="1080" height="1080" loading="lazy" class="mt-10 aspect-[4/3] w-full rounded-2xl object-cover object-top ring-1 ring-white/10" />
+      <p class="mt-3 text-xs text-slate2-400">Sebastián Salinas Fuenzalida, cofundador y CEO de Dunora.</p>
     </div>
     <ul class="grid gap-4 sm:grid-cols-2">
       <li class="rounded-2xl border border-white/10 bg-navy-800/60 p-6"><p class="font-serif text-xl text-copper-300">Gestión integral</p><p class="mt-2 text-sm text-slate2-300">Clientes, causas, plazos, tareas y documentos en un solo flujo.</p></li>
@@ -437,7 +798,10 @@
 
 <section id="contacto" class="bg-navy-950 py-24 text-white sm:py-28">
   <div class="mx-auto grid max-w-6xl items-center gap-14 px-6 lg:grid-cols-12 lg:px-8">
-   <img src="assets/sebastian-salinas-fuenzalida-contacto.jpg" alt="Sebastián Salinas Fuenzalida" width="976" height="1300" loading="lazy" class="mx-auto aspect-[4/5] w-full max-w-xs rounded-2xl object-cover lg:col-span-4" />
+   <figure class="lg:col-span-4">
+    <img src="assets/sebastian-salinas-fuenzalida-contacto.jpg" alt="Sebastián Salinas Fuenzalida, abogado y empresario chileno" width="1080" height="1439" loading="lazy" class="mx-auto aspect-[4/5] w-full max-w-xs rounded-2xl object-cover" />
+    <figcaption class="mt-3 text-center text-xs text-slate2-400">Sebastián Salinas Fuenzalida</figcaption>
+   </figure>
    <div class="text-center lg:col-span-8 lg:text-left">
     <p class="eyebrow text-copper-400">Contacto</p>
     <h2 class="mt-4 font-serif text-4xl sm:text-5xl">Conversemos sobre su próximo desafío</h2>
@@ -449,6 +813,7 @@
       <li><a href="https://www.salinasycia.cl/" target="_blank" rel="noopener" class="block rounded-full border border-white/15 px-5 py-2.5 hover:border-copper-400">Salinas &amp; Cía. ↗</a></li>
       <li><a href="https://www.regis.cl/" target="_blank" rel="noopener" class="block rounded-full border border-white/15 px-5 py-2.5 hover:border-copper-400">REGIS ↗</a></li>
       <li><a href="https://dunora.ai/" target="_blank" rel="noopener" class="block rounded-full border border-white/15 px-5 py-2.5 hover:border-copper-400">Dunora ↗</a></li>
+      <li><a href="prensa/" class="block rounded-full border border-copper-500/60 px-5 py-2.5 text-copper-300 hover:border-copper-400">Fotos y prensa →</a></li>
     </ul>
    </div>
   </div>
@@ -456,7 +821,7 @@
 </main>
 
 <footer class="bg-navy-950 border-t border-white/10 py-8 text-center text-xs text-slate2-500">
-  <p>© 2026 Sebastián Salinas Fuenzalida · Abogado · Santiago, Chile · Última actualización: 23 de noviembre de 2026</p>
+  <p>© 2026 Sebastián Salinas Fuenzalida · Abogado · Santiago, Chile · Última actualización: 26 de noviembre de 2026 · <a class="underline hover:text-copper-300" href="prensa/">Fotos y prensa</a></p>
 </footer>
 </body>
 </html>

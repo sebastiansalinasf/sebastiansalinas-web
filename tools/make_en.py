@@ -161,6 +161,16 @@ T = {
  'Ver todos los comentarios →': 'See all articles (Spanish) →', 'Leer comentario →': 'Read article (Spanish) →',
  'href="blog/': 'href="../blog/',
  '>Blog<': '>Blog<',
+ # ---- fotos / prensa ----
+ 'Sebastián Salinas Fuenzalida · Abogado y empresario</p>': 'Sebastián Salinas Fuenzalida · Lawyer and entrepreneur</p>',
+ 'Sebastián Salinas Fuenzalida, abogado de empresa y MBA.</p>': 'Sebastián Salinas Fuenzalida, business lawyer and MBA.</p>',
+ 'Sebastián Salinas Fuenzalida, cofundador y CEO de Dunora.</p>': 'Sebastián Salinas Fuenzalida, co-founder and CEO of Dunora.</p>',
+ 'alt="Sebastián Salinas Fuenzalida, abogado, socio fundador de Salinas &amp; Cía. Abogados y cofundador de Dunora"': 'alt="Sebastián Salinas Fuenzalida, lawyer, founding partner of Salinas &amp; Cía. Abogados and co-founder of Dunora"',
+ 'alt="Sebastián Salinas Fuenzalida, abogado de empresa y MBA, Santiago de Chile"': 'alt="Sebastián Salinas Fuenzalida, business lawyer and MBA, Santiago, Chile"',
+ 'alt="Sebastián Salinas Fuenzalida, abogado y empresario chileno"': 'alt="Sebastián Salinas Fuenzalida, Chilean lawyer and entrepreneur"',
+ '>Fotos y prensa →<': '>Photos and press (Spanish) →<', '>Fotos y prensa<': '>Photos and press<', '>Prensa<': '>Press<',
+ 'href="prensa/': 'href="../prensa/',
+ 'Última actualización: ': 'Última actualización: ',
  # ---- faq / contacto ----
  '>Preguntas frecuentes<': '>Frequently asked questions<', 'Sobre Sebastián Salinas Fuenzalida': 'About Sebastián Salinas Fuenzalida',
  'Conversemos sobre su próximo desafío': 'Let’s talk about your next challenge',

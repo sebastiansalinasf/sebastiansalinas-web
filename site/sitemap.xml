@@ -10,6 +10,8 @@
     <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-perfil.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-dunora.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-contacto.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-retrato.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-reunion.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-sudamericano-star-2019-club-nautico-olivos.jpg</image:loc></image:image>
   </url>
   <url>
@@ -22,11 +24,23 @@
     <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-perfil.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-dunora.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-contacto.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-retrato.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-reunion.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-sudamericano-star-2019-club-nautico-olivos.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/llms.txt</loc>
     <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/prensa/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-abogado.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-retrato.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-perfil.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-contacto.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-dunora.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.sebastiansalinas.cl/assets/sebastian-salinas-fuenzalida-reunion.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/blog/</loc>
