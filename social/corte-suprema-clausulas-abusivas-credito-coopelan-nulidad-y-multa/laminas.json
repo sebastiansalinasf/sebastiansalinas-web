@@ -1,0 +1,56 @@
+{
+ "slug": "lamina",
+ "slides": [
+  {
+   "type": "cover",
+   "dark": true,
+   "eyebrow": "Fallos · Corte Suprema",
+   "title": "Anular una cláusula abusiva no libera de la multa",
+   "subtitle": "Lo que el caso SERNAC con Coopelan enseña a toda empresa que vende a plazo o con crédito propio."
+  },
+  {
+   "type": "text",
+   "eyebrow": "1 · El caso",
+   "title": "Un contrato de crédito bajo la lupa",
+   "text": "El SERNAC demandó a Coopelan Comercial S.A. por doce cláusulas de su contrato de adhesión de compraventa a plazo y línea de crédito.",
+   "box": "Primera y segunda instancia validaron casi todo. La Corte Suprema, en el **Rol N.º 12.263‑2025** (17/11/2026), corrigió ese criterio."
+  },
+  {
+   "type": "text",
+   "eyebrow": "2 · Lo que anuló la Corte",
+   "title": "Dos cláusulas muy comunes",
+   "bullets": [
+    "**Término unilateral** de la línea de crédito «ante cualquier incumplimiento», sin distinguir su gravedad.",
+    "**Mandato amplio para firmar pagarés**, sin explicar cómo se rinde cuenta ni a quién puede delegarse.",
+    "Se suman a la ya anulada en primera instancia: **compartir información comercial** con terceros sin finalidad definida."
+   ]
+  },
+  {
+   "type": "stat",
+   "eyebrow": "3 · La clave",
+   "title": "Nulidad y multa se acumulan",
+   "stat": "85 UTM",
+   "text": "Multas totales. La nulidad deja sin efecto la cláusula; la multa sanciona y disuade. Una no reemplaza a la otra."
+  },
+  {
+   "type": "checklist",
+   "eyebrow": "4 · Qué hacer hoy",
+   "title": "Checklist para empresas",
+   "bullets": [
+    "Revisar los contratos de adhesión que otorgan crédito o pagos diferidos.",
+    "Cambiar causales de término genéricas por causales **objetivas y proporcionales**.",
+    "Dar **aviso previo** y opción de regularizar antes de cortar el crédito.",
+    "Acotar los mandatos para pagarés: objeto, montos, **rendición de cuenta** y delegación."
+   ]
+  },
+  {
+   "type": "close",
+   "dark": true,
+   "eyebrow": "Conclusión",
+   "title": "¿Podría explicar a un juez, cláusula por cláusula, por qué su contrato es equilibrado?",
+   "text": "Análisis completo en el blog:",
+   "cta": "sebastiansalinas.cl/blog",
+   "disclaimer": "Este contenido tiene fines informativos y no constituye asesoría legal para un caso particular."
+  }
+ ]
+}
