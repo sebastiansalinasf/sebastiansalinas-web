@@ -9,6 +9,7 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 OUT = REPO / 'site' / 'assets'
 NAME = 'Sebastián Salinas Fuenzalida'
 CREDIT = 'Archivo Sebastián Salinas Fuenzalida'
+COPYRIGHT = '© 2026 Sebastián Salinas Fuenzalida'
 RIGHTS_URL = 'https://www.sebastiansalinas.cl/prensa/#uso'
 
 # archivo original -> (archivo de salida, recorte (izq, arriba, der, abajo) o None, descripción)
@@ -30,6 +31,9 @@ def xmp(desc):
 <dc:title><rdf:Alt><rdf:li xml:lang="x-default">{n}</rdf:li></rdf:Alt></dc:title>
 <dc:description><rdf:Alt><rdf:li xml:lang="x-default">{d}</rdf:li></rdf:Alt></dc:description>
 <dc:subject><rdf:Bag><rdf:li>{n}</rdf:li><rdf:li>abogado</rdf:li><rdf:li>Salinas &amp; Cía. Abogados</rdf:li><rdf:li>Dunora</rdf:li><rdf:li>REGIS</rdf:li></rdf:Bag></dc:subject>
+<dc:creator><rdf:Seq><rdf:li>{n}</rdf:li></rdf:Seq></dc:creator>
+<dc:rights><rdf:Alt><rdf:li xml:lang="x-default">{escape(COPYRIGHT)}</rdf:li></rdf:Alt></dc:rights>
+<xmpRights:Marked>True</xmpRights:Marked>
 <photoshop:Headline>{n}</photoshop:Headline>
 <photoshop:Credit>{c}</photoshop:Credit>
 <photoshop:City>Santiago</photoshop:City><photoshop:Country>Chile</photoshop:Country>
