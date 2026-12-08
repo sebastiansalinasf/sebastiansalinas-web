@@ -162,6 +162,10 @@ T = {
  'href="blog/': 'href="../blog/',
  '>Blog<': '>Blog<',
  # ---- cuadernos ----
+ 'href="cuadernos/la-escalera-de-caracol-y-el-salario/"': 'href="notebooks/the-winding-staircase-and-the-wages/"',
+ 'El camino interior · Cuaderno N.º 2': 'The inner path · Notebook No. 2',
+ '>La escalera de caracol y el salario<': '>The Winding Staircase and the Wages<',
+ 'El camino y el fruto: el ascenso y lo que el viaje deja en quien lo recorre.': 'The path and the fruit: the ascent and what the journey leaves in the traveler.',
  'href="cuadernos/el-pentagrama-hermetico-tetragramaton/"': 'href="notebooks/the-hermetic-pentagram-tetragrammaton/"',
  'href="cuadernos/"': 'href="../cuadernos/"',
  '>Cuadernos<': '>Notebooks<',
