@@ -62,4 +62,22 @@
     <loc>https://www.sebastiansalinas.cl/blog/ia-en-la-empresa-de-la-adopcion-a-la-productividad/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/cuadernos/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/cuadernos/el-pentagrama-hermetico-tetragramaton/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/el-pentagrama-hermetico-tetragramaton/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/the-hermetic-pentagram-tetragrammaton/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/el-pentagrama-hermetico-tetragramaton/" />
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/en/notebooks/the-hermetic-pentagram-tetragrammaton/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/el-pentagrama-hermetico-tetragramaton/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/the-hermetic-pentagram-tetragrammaton/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/el-pentagrama-hermetico-tetragramaton/" />
+  </url>
 </urlset>

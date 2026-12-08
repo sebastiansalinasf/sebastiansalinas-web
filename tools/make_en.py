@@ -161,6 +161,34 @@ T = {
  'Ver todos los comentarios →': 'See all articles (Spanish) →', 'Leer comentario →': 'Read article (Spanish) →',
  'href="blog/': 'href="../blog/',
  '>Blog<': '>Blog<',
+ # ---- cuadernos ----
+ 'href="cuadernos/el-pentagrama-hermetico-tetragramaton/"': 'href="notebooks/the-hermetic-pentagram-tetragrammaton/"',
+ 'href="cuadernos/"': 'href="../cuadernos/"',
+ '>Cuadernos<': '>Notebooks<',
+ 'Cuadernos de pensamiento simbólico</p>': 'Notebooks on symbolic thought</p>',
+ 'Símbolo, tradición y sentido</h2>': 'Symbol, tradition and meaning</h2>',
+ '>Ensayos místicos<': '>Mystical essays<',
+ 'Un espacio de reflexión de Sebastián Salinas Fuenzalida sobre el lenguaje de los símbolos, las corrientes místicas y esotéricas —del hermetismo y la cábala al rosacrucismo y la masonería— y la búsqueda de sentido que acompaña a toda vida.': 'A space where Sebastián Salinas Fuenzalida reflects on the language of symbols, the mystical and esoteric currents —from Hermeticism and Kabbalah to Rosicrucianism and Freemasonry— and the search for meaning that accompanies every life.',
+ '>Símbolos y arquetipos<': '>Symbols and archetypes<',
+ 'La luz y la sombra, el número, la geometría y el lenguaje universal de los símbolos.': 'Light and shadow, number, geometry and the universal language of symbols.',
+ '>Mística y esoterismo<': '>Mysticism and esotericism<',
+ 'Hermetismo, gnosis, alquimia, cábala, rosacrucismo, masonería, mística cristiana y sufí: su historia, sus textos y sus ideas.': 'Hermeticism, gnosis, alchemy, Kabbalah, Rosicrucianism, Freemasonry, Christian and Sufi mysticism: their history, texts and ideas.',
+ '>El camino interior<': '>The inner path<',
+ 'Virtud, silencio, disciplina y transformación personal, de los estoicos a los místicos.': 'Virtue, silence, discipline and personal transformation, from the Stoics to the mystics.',
+ '>Derecho y símbolo<': '>Law and symbol<',
+ 'La balanza, la venda de Temis, el rito y la forma: lo sagrado y lo simbólico en la justicia.': 'The scales, the blindfold of Themis, rite and form: the sacred and the symbolic in justice.',
+ 'Cuadernos publicados y próximos temas': 'Published notebooks and upcoming topics',
+ 'Mística y esoterismo · Cuaderno N.º 1': 'Mysticism and esotericism · Notebook No. 1',
+ '>El Pentagrama Hermético / Tetragrámaton<': '>The Hermetic Pentagram / Tetragrammaton<',
+ 'El Nombre, la Estrella y el paso del cuatro al cinco.': 'The Name, the Star and the passage from four to five.',
+ 'Leer cuaderno →': 'Read notebook →',
+ 'Mística y esoterismo · Próximamente': 'Mysticism and esotericism · Coming soon',
+ 'Símbolos y arquetipos · Próximamente': 'Symbols and archetypes · Coming soon',
+ 'La Gran Obra: lo que los alquimistas buscaban en realidad': 'The Great Work: what the alchemists were really seeking',
+ 'Más allá del oro: la alquimia como metáfora de la transformación interior.': 'Beyond gold: alchemy as a metaphor for inner transformation.',
+ 'Pitágoras y el número: armonía como ética': 'Pythagoras and number: harmony as ethics',
+ 'Cuando la proporción era también una forma de vivir con justicia.': 'When proportion was also a way of living justly.',
+ 'Ver todos los cuadernos →': 'All notebooks (Spanish) →',
  # ---- fotos / prensa ----
  'Sebastián Salinas Fuenzalida · Abogado y empresario</p>': 'Sebastián Salinas Fuenzalida · Lawyer and entrepreneur</p>',
  'Sebastián Salinas Fuenzalida, abogado de empresa y MBA.</p>': 'Sebastián Salinas Fuenzalida, business lawyer and MBA.</p>',
@@ -205,7 +233,7 @@ def build():
     per['jobTitle'] = ["Lawyer", "Founding Partner, Salinas & Cía. Abogados", "Co-founder and CEO, Dunora",
                        "Executive Director, REGIS Abogados Inmobiliarios", "Public Auctioneer"]
     per['knowsAbout'] = ["Business law", "Corporate governance", "Family businesses", "Real estate law", "Foreclosures and auctions",
-                         "Civil litigation", "Family law", "Arbitration", "LegalTech", "Artificial intelligence in law", "Auctions", "Competitive sailing"]
+                         "Civil litigation", "Family law", "Arbitration", "LegalTech", "Artificial intelligence in law", "Auctions", "Competitive sailing", "Symbolism and esoteric traditions"]
     per['knowsLanguage'] = ["es", "en"]
     for mo in per.get('memberOf', []):
         if 'ISCYRA' in mo.get('name',''): mo['description'] = "Registered member No. 6870, Valparaíso Fleet, District 18 (Chile)"
