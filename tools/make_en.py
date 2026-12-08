@@ -261,6 +261,17 @@ def build():
     # translate outside JSON-LD
     m = re.search(r'<script type="application/ld\+json">.*?</script>', h, re.S)
     head, ldblock, tail = h[:m.start()], m.group(0), h[m.end():]
+    # cuadernos: traducciones a partir de content/cuadernos.json; los «Próximamente» no se traducen, se omiten
+    CAT = {'Símbolos y arquetipos': 'Symbols and archetypes', 'Mística y esoterismo': 'Mysticism and esotericism',
+           'El camino interior': 'The inner path', 'Derecho y símbolo': 'Law and symbol'}
+    cj = _REPO / 'content' / 'cuadernos.json'
+    if cj.exists():
+        for x in json.loads(cj.read_text(encoding='utf-8')):
+            T[f'href="cuadernos/{x["slug"]}/"'] = f'href="notebooks/{x["slug_en"]}/"'
+            T[f'{x["category"]} · Cuaderno N.º {x["numero"]}'] = f'{CAT.get(x["category"], x["category_en"])} · Notebook No. {x["numero"]}'
+            T[f'>{x["title"]}<'] = f'>{x["title_en"]}<'
+            T[f'{x["subtitle"]}.'] = f'{x["subtitle_en"]}.'
+    tail = re.sub(r'\s*<!-- PROX:START -->.*?<!-- PROX:END -->', '', tail, flags=re.S)
     def tr(x):
         for k in sorted(T, key=len, reverse=True):
             x = x.replace(k, T[k])

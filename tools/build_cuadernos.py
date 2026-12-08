@@ -120,8 +120,28 @@ def card(x, href, light=True):
         <a href="{href}" class="mt-4 inline-block text-sm font-semibold text-copper-600 hover:text-copper-500">Leer cuaderno →</a>
       </article>'''
 
-PROX = [("Mística y esoterismo", "La Gran Obra: lo que los alquimistas buscaban en realidad", "Más allá del oro: la alquimia como metáfora de la transformación interior."),
-        ("Símbolos y arquetipos", "Pitágoras y el número: armonía como ética", "Cuando la proporción era también una forma de vivir con justicia.")]
+ORDEN = ["Símbolos y arquetipos", "Mística y esoterismo", "El camino interior", "Derecho y símbolo"]
+
+def temario():
+    """{temática: [(hecho, título), ...]} desde content/cuadernos-temario.md"""
+    out, cur = {}, None
+    for ln in (CONTENT / 'cuadernos-temario.md').read_text(encoding='utf-8').splitlines():
+        if ln.startswith('## '):
+            cur = ln[3:].strip(); out[cur] = []
+        elif cur and re.match(r'- \[( |x)\] ', ln):
+            out[cur].append((ln[3] == 'x', ln[6:].split(' · ')[0].strip()))
+    return out
+
+def proximos(items, n):
+    """Próximos n temas en el orden de rotación, a partir de la temática del último cuaderno."""
+    t = temario(); pend = {k: [x for d, x in v if not d] for k, v in t.items()}
+    i = ORDEN.index(items[0]['category']) if items and items[0]['category'] in ORDEN else -1
+    res = []
+    for _ in range(40):
+        i = (i + 1) % len(ORDEN); c = ORDEN[i]
+        if pend.get(c): res.append((c, pend[c].pop(0)))
+        if len(res) >= n: break
+    return res
 
 LINEAS = [("Símbolos y arquetipos", "La luz y la sombra, el número, la geometría y el lenguaje universal de los símbolos."),
           ("Mística y esoterismo", "Hermetismo, gnosis, alquimia, cábala, rosacrucismo, masonería, mística cristiana y sufí: su historia, sus textos y sus ideas."),
@@ -132,11 +152,10 @@ INTRO = 'Un espacio de reflexión de Sebastián Salinas Fuenzalida sobre el leng
 
 def section(items):
     cards = '\n'.join(card(x, f'cuadernos/{x["slug"]}/') for x in items[:3])
-    prox = '\n'.join(f'''      <article class="rounded-2xl border border-white/10 bg-navy-950/40 p-7">
+    prox = '\n'.join(f'''      <!-- PROX:START --><article class="rounded-2xl border border-white/10 bg-navy-950/40 p-7">
         <p class="text-sm text-slate2-400">{c} · Próximamente</p>
         <h3 class="mt-2 font-serif text-2xl leading-snug text-white">{t}</h3>
-        <p class="mt-3 text-sm leading-relaxed text-slate2-400">{d}</p>
-      </article>''' for c, t, d in PROX[:max(0, 3 - len(items))])
+      </article><!-- PROX:END -->''' for c, t in proximos(items, max(0, 3 - len(items))))
     lineas = '\n'.join(f'      <li class="rounded-2xl border {"border-copper-500/40" if i == 3 else "border-white/10"} bg-navy-950/40 p-6"><p class="font-serif text-2xl text-copper-300">{a}</p><p class="mt-2 text-sm leading-relaxed text-slate2-400">{b}</p></li>' for i, (a, b) in enumerate(LINEAS))
     return f'''<!-- CUADERNOS:START -->
 <!-- ================= CUADERNOS DE PENSAMIENTO SIMBÓLICO ================= -->
@@ -172,13 +191,27 @@ def index_page(items):
           "hasPart": [{"@type": "Article", "@id": f'{url}{x["slug"]}/#article', "headline": x['title'], "url": f'{url}{x["slug"]}/'} for x in items]}
     h = head('Cuadernos de pensamiento simbólico · Sebastián Salinas Fuenzalida', INTRO, url, '../assets/styles.css', 'es-CL', ld)
     h += '\n' + nav('../', [('Inicio', '../'), ('Blog', '../blog/'), ('Contacto', '../#contacto')])
-    lst = '\n'.join(f'''    <article class="border-b border-navy-900/10 py-8">
-      <p class="text-sm text-slate2-500">{x["category"]} · Cuaderno N.º {x["numero"]} · <time datetime="{x["published"]}">{fecha(x["published"])}</time></p>
-      <h2 class="mt-2 font-serif text-3xl leading-snug"><a href="{x["slug"]}/" class="hover:text-copper-600">{x["title"]}</a></h2>
-      <p class="mt-1 font-serif text-xl italic text-copper-600">{x["subtitle"]}</p>
-      <p class="mt-3 leading-relaxed text-navy-800">{x["summary"]}</p>
-      <a href="{x["slug"]}/" class="mt-4 inline-block text-sm font-semibold text-copper-600 hover:text-copper-500">Leer cuaderno →</a>
-    </article>''' for x in items)
+    t = temario(); desc = dict(LINEAS); bloques = []
+    for c in ORDEN:
+        pub = [x for x in items if x['category'] == c]
+        arts = '\n'.join(f'''      <article class="border-b border-navy-900/10 py-6">
+        <p class="text-sm text-slate2-500">Cuaderno N.º {x["numero"]} · <time datetime="{x["published"]}">{fecha(x["published"])}</time></p>
+        <h3 class="mt-2 font-serif text-2xl leading-snug"><a href="{x["slug"]}/" class="hover:text-copper-600">{x["title"]}</a></h3>
+        <p class="mt-1 font-serif text-lg italic text-copper-600">{x["subtitle"]}</p>
+        <p class="mt-2 leading-relaxed text-navy-800">{x["summary"]}</p>
+        <a href="{x["slug"]}/" class="mt-3 inline-block text-sm font-semibold text-copper-600 hover:text-copper-500">Leer cuaderno →</a>
+      </article>''' for x in pub) or '      <p class="py-6 text-navy-800">El primer cuaderno de esta temática se publicará próximamente.</p>'
+        nxt = [x for d, x in t.get(c, []) if not d][:3]
+        prox = ('      <p class="mt-5 text-xs font-semibold uppercase tracking-[0.2em] text-slate2-500">Próximos temas</p>\n      <ul class="mt-2 space-y-1 text-navy-800">' + ''.join(f'<li>· {x}</li>' for x in nxt) + '</ul>') if nxt else ''
+        bloques.append(f'''    <section class="mt-14">
+      <h2 class="font-serif text-3xl text-navy-900">{c}</h2>
+      <p class="mt-2 text-slate2-500">{desc[c]}</p>
+      <div class="mt-4 border-t border-navy-900/10">
+{arts}
+      </div>
+{prox}
+    </section>''')
+    lst = '\n'.join(bloques)
     h += f'''
 <main class="mx-auto max-w-3xl px-6 py-14 sm:py-20">
   <p class="eyebrow text-copper-600">Cuadernos de pensamiento simbólico</p>
@@ -186,9 +219,8 @@ def index_page(items):
   {DOTS.format(c="mt-4 h-3.5 w-4 text-copper-500")}
   <p class="mt-4 font-serif text-2xl italic text-copper-600">Ensayos místicos</p>
   <p class="mt-6 text-lg leading-relaxed text-navy-800">{INTRO}</p>
-  <div class="mt-10 border-t border-navy-900/10">
+  <p class="mt-8 text-sm text-slate2-500">Cuatro temáticas · Nuevos cuadernos cada lunes y viernes</p>
 {lst}
-  </div>
 </main>
 ''' + foot('../')
     (SITE / 'cuadernos').mkdir(exist_ok=True)
