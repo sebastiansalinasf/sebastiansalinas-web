@@ -64,7 +64,21 @@
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/cuadernos/la-venda-de-temis/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/la-venda-de-temis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/the-blindfold-of-themis/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/la-venda-de-temis/" />
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/en/notebooks/the-blindfold-of-themis/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/la-venda-de-temis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/the-blindfold-of-themis/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/la-venda-de-temis/" />
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/la-escalera-de-caracol-y-el-salario/</loc>
