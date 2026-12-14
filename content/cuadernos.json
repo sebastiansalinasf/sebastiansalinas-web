@@ -30,5 +30,21 @@
     "written": "2025-11-11",
     "published": "2026-12-08",
     "reading": 10
+  },
+  {
+    "slug": "que-es-un-simbolo",
+    "slug_en": "what-is-a-symbol",
+    "numero": 4,
+    "title": "¿Qué es un símbolo?",
+    "title_en": "What Is a Symbol?",
+    "subtitle": "Signo, alegoría y arquetipo: tres maneras de decir más de lo que se ve",
+    "subtitle_en": "Sign, allegory and archetype: three ways of saying more than meets the eye",
+    "category": "Símbolos y arquetipos",
+    "category_en": "Symbols and archetypes",
+    "summary": "Ensayo introductorio sobre qué es un símbolo: el sýmbolon griego partido en dos, la diferencia entre signo, alegoría y símbolo según Peirce, Goethe, Eliade y Ricoeur, y los arquetipos de Carl Jung.",
+    "summary_en": "An introductory essay on what a symbol is: the Greek sýmbolon broken in two, the difference between sign, allegory and symbol according to Peirce, Goethe, Eliade and Ricoeur, and Carl Jung's archetypes.",
+    "written": "2026-12-14",
+    "published": "2026-12-14",
+    "reading": 6
   }
 ]

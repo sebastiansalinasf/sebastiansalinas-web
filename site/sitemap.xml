@@ -64,7 +64,21 @@
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/cuadernos/que-es-un-simbolo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/que-es-un-simbolo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/what-is-a-symbol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/que-es-un-simbolo/" />
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/en/notebooks/what-is-a-symbol/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/que-es-un-simbolo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/what-is-a-symbol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/que-es-un-simbolo/" />
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/la-escalera-de-caracol-y-el-salario/</loc>
