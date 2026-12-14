@@ -8,7 +8,7 @@ Dentro de cada temática se toma el primer tema sin marcar. Al publicar, se marc
 Sebastián puede reordenar, agregar o quitar temas editando esta lista.
 
 ## Símbolos y arquetipos
-- [ ] ¿Qué es un símbolo? Signo, alegoría y arquetipo
+- [x] ¿Qué es un símbolo? Signo, alegoría y arquetipo · que-es-un-simbolo
 - [ ] Pitágoras y el número: armonía como ética
 - [ ] Luz y sombra: el lenguaje de los opuestos
 - [ ] El laberinto: perderse para encontrarse
