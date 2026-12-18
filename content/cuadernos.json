@@ -30,5 +30,21 @@
     "written": "2025-11-11",
     "published": "2026-12-08",
     "reading": 10
+  },
+  {
+    "slug": "que-es-el-esoterismo",
+    "slug_en": "what-is-esotericism",
+    "numero": 5,
+    "title": "¿Qué es el esoterismo?",
+    "title_en": "What Is Esotericism?",
+    "subtitle": "Lo que se enseña afuera y lo que se enseña adentro",
+    "subtitle_en": "What is taught outside and what is taught within",
+    "category": "Mística y esoterismo",
+    "category_en": "Mysticism and esotericism",
+    "summary": "Introducción al esoterismo para neófitos: el origen de las palabras «esotérico» y «exotérico», la antigua distinción entre enseñanza pública y reservada, y cómo lo estudian hoy los historiadores.",
+    "summary_en": "An introduction to esotericism for newcomers: the origin of the words “esoteric” and “exoteric”, the ancient distinction between public and reserved teaching, and how historians study it today.",
+    "written": "2026-12-18",
+    "published": "2026-12-18",
+    "reading": 6
   }
 ]
