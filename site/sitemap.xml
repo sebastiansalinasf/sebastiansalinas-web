@@ -64,7 +64,21 @@
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/cuadernos/socrates-y-el-conocete-a-ti-mismo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/socrates-y-el-conocete-a-ti-mismo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/socrates-and-know-thyself/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/socrates-y-el-conocete-a-ti-mismo/" />
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/en/notebooks/socrates-and-know-thyself/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/socrates-y-el-conocete-a-ti-mismo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/socrates-and-know-thyself/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/socrates-y-el-conocete-a-ti-mismo/" />
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/que-es-el-esoterismo/</loc>
