@@ -64,7 +64,21 @@
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/cuadernos/la-balanza-equilibrio-juicio-y-medida/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/la-balanza-equilibrio-juicio-y-medida/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/the-scales-balance-judgment-and-measure/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/la-balanza-equilibrio-juicio-y-medida/" />
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/en/notebooks/the-scales-balance-judgment-and-measure/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/la-balanza-equilibrio-juicio-y-medida/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/the-scales-balance-judgment-and-measure/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/la-balanza-equilibrio-juicio-y-medida/" />
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/socrates-y-el-conocete-a-ti-mismo/</loc>
