@@ -9,7 +9,7 @@ Sebastián puede reordenar, agregar o quitar temas editando esta lista.
 
 ## Símbolos y arquetipos
 - [ ] ¿Qué es un símbolo? Signo, alegoría y arquetipo
-- [ ] Pitágoras y el número: armonía como ética
+- [x] Pitágoras y el número: armonía como ética · pitagoras-y-el-numero
 - [ ] Luz y sombra: el lenguaje de los opuestos
 - [ ] El laberinto: perderse para encontrarse
 - [ ] El ouroboros: la serpiente que se muerde la cola y el tiempo cíclico

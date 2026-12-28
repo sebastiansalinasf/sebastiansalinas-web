@@ -62,5 +62,21 @@
     "written": "2026-12-21",
     "published": "2026-12-21",
     "reading": 6
+  },
+  {
+    "slug": "pitagoras-y-el-numero",
+    "slug_en": "pythagoras-and-number",
+    "numero": 8,
+    "title": "Pitágoras y el número",
+    "title_en": "Pythagoras and Number",
+    "subtitle": "La armonía como ética: de las cuerdas de la lira a la medida de la vida",
+    "subtitle_en": "Harmony as ethics: from the strings of the lyre to the measure of a life",
+    "category": "Símbolos y arquetipos",
+    "category_en": "Symbols and archetypes",
+    "summary": "Introducción a Pitágoras para neófitos: lo que se sabe y lo que es leyenda, el descubrimiento de que la armonía musical responde a proporciones numéricas y cómo los pitagóricos convirtieron esa medida en una ética de la vida.",
+    "summary_en": "An introduction to Pythagoras for newcomers: what is known and what is legend, the discovery that musical harmony follows numerical ratios, and how the Pythagoreans turned that measure into an ethics of life.",
+    "written": "2026-12-28",
+    "published": "2026-12-28",
+    "reading": 6
   }
 ]
