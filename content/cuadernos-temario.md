@@ -39,7 +39,7 @@ Sebastián puede reordenar, agregar o quitar temas editando esta lista.
 - [ ] El silencio: de los pitagóricos a los monjes
 
 ## Derecho y símbolo
-- [ ] La venda de Temis: por qué la justicia no mira
+- [x] La venda de Temis: por qué la justicia no mira · la-venda-de-temis
 - [ ] La balanza: equilibrio, juicio y medida
 - [ ] Maat: la pluma egipcia de la verdad y la justicia
 - [ ] Antígona: la ley escrita y la ley no escrita
