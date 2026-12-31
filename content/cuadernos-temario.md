@@ -18,7 +18,7 @@ Sebastián puede reordenar, agregar o quitar temas editando esta lista.
 
 ## Mística y esoterismo
 - [x] El Pentagrama Hermético / Tetragrámaton · el-pentagrama-hermetico-tetragramaton
-- [ ] ¿Qué es el esoterismo? Lo que se enseña afuera y lo que se enseña adentro
+- [x] ¿Qué es el esoterismo? Lo que se enseña afuera y lo que se enseña adentro · que-es-el-esoterismo
 - [ ] Hermes Trismegisto y los siete principios herméticos
 - [ ] La Gran Obra: lo que los alquimistas buscaban en realidad
 - [ ] La cábala para principiantes: el Árbol de la Vida
@@ -31,7 +31,7 @@ Sebastián puede reordenar, agregar o quitar temas editando esta lista.
 
 ## El camino interior
 - [x] La escalera de caracol y el salario · la-escalera-de-caracol-y-el-salario
-- [ ] Sócrates y el «conócete a ti mismo»
+- [x] Sócrates y el «conócete a ti mismo» · socrates-y-el-conocete-a-ti-mismo
 - [ ] Platón y el mito de la caverna: salir a la luz
 - [ ] Los estoicos: Marco Aurelio, Epicteto y el dominio de sí
 - [ ] Juan de la Cruz y la noche oscura del alma
