@@ -40,7 +40,7 @@ Sebastián puede reordenar, agregar o quitar temas editando esta lista.
 
 ## Derecho y símbolo
 - [x] La venda de Temis: por qué la justicia no mira · la-venda-de-temis
-- [ ] La balanza: equilibrio, juicio y medida
+- [x] La balanza: equilibrio, juicio y medida · la-balanza-equilibrio-juicio-y-medida
 - [ ] Maat: la pluma egipcia de la verdad y la justicia
 - [ ] Antígona: la ley escrita y la ley no escrita
 - [ ] El juicio de Salomón: la sabiduría del juez
