@@ -92,7 +92,21 @@
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/cuadernos/hermes-trismegisto-y-los-siete-principios-hermeticos/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/hermes-trismegisto-y-los-siete-principios-hermeticos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/hermes-trismegistus-and-the-seven-hermetic-principles/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/hermes-trismegisto-y-los-siete-principios-hermeticos/" />
+  </url>
+  <url>
+    <loc>https://www.sebastiansalinas.cl/en/notebooks/hermes-trismegistus-and-the-seven-hermetic-principles/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sebastiansalinas.cl/cuadernos/hermes-trismegisto-y-los-siete-principios-hermeticos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sebastiansalinas.cl/en/notebooks/hermes-trismegistus-and-the-seven-hermetic-principles/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sebastiansalinas.cl/cuadernos/hermes-trismegisto-y-los-siete-principios-hermeticos/" />
   </url>
   <url>
     <loc>https://www.sebastiansalinas.cl/cuadernos/pitagoras-y-el-numero/</loc>
