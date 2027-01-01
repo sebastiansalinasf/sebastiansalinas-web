@@ -19,7 +19,7 @@ Sebastián puede reordenar, agregar o quitar temas editando esta lista.
 ## Mística y esoterismo
 - [x] El Pentagrama Hermético / Tetragrámaton · el-pentagrama-hermetico-tetragramaton
 - [x] ¿Qué es el esoterismo? Lo que se enseña afuera y lo que se enseña adentro · que-es-el-esoterismo
-- [ ] Hermes Trismegisto y los siete principios herméticos
+- [x] Hermes Trismegisto y los siete principios herméticos · hermes-trismegisto-y-los-siete-principios-hermeticos
 - [ ] La Gran Obra: lo que los alquimistas buscaban en realidad
 - [ ] La cábala para principiantes: el Árbol de la Vida
 - [ ] Los misterios de Eleusis: la iniciación en la Antigüedad
